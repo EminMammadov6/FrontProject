@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Christ Christmas Gift Shop</title>
+  <link rel="icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/lists.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/contact.js"></script>
+  <script defer src="js/lists.js"></script>
+</head>
+<body>
+  <header></header>
+  <main>
+    <section class="page-banner"><h1>Contact Us</h1></section>
+    <div class="container contact section-space">
+      <section>
+        <h2>Contact Info</h2>
+        <p>Have a question about a gift, a product or your order? Get in touch with our shop.</p>
+        <address>
+          <p><strong>Address</strong> House 09, Road 3, Dhaka</p>
+          <p><strong>Email</strong> <a href="mailto:christ@email.com">christ@email.com</a></p>
+          <p><strong>Phone</strong> <a href="tel:+9985478565">+99 854 785 65</a></p>
+        </address>
+        <div class="social"></div>
+      </section>
+      <section>
+        <h2>Send Your Message</h2>
+        <form id="contact-form">
+          <input name="name" placeholder="Your Name" aria-label="Your name" autocomplete="name" required maxlength="80" pattern=".*\S.*">
+          <input name="email" type="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
+          <textarea name="message" placeholder="Your Message" aria-label="Your message" required maxlength="1200"></textarea>
+          <button>Submit</button>
+          <p role="status">Opens a draft in your email app.</p>
+        </form>
+      </section>
+    </div>
+    <section class="map" aria-label="Location">
+      <iframe title="Dhaka map" loading="lazy" src="https://www.google.com/maps?q=Dhaka%2C%20Bangladesh&amp;output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a class="button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=House+09+Road+3+Dhaka">Open in Google Maps</a>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+</html>
