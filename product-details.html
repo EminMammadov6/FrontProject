@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Details | Christ Christmas Gift Shop</title>
+  <link rel="icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/lists.css">
+  <link rel="stylesheet" href="css/details.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/details.js"></script>
+  <script defer src="js/lists.js"></script>
+</head>
+<body>
+  <header></header>
+  <main>
+    <section class="page-banner"><h1>Product Details</h1></section>
+    <section class="container section-space" aria-labelledby="product-name">
+      <div class="product-view">
+        <div class="gallery">
+          <nav aria-label="Product selection"></nav>
+          <img class="main-photo" alt="">
+        </div>
+        <div class="product-options">
+          <h2 id="product-name"></h2>
+          <p class="rating" aria-label="Rated 5 out of 5">★★★★★</p>
+          <strong class="product-price"></strong>
+          <p class="description"></p>
+          <fieldset>
+            <legend>Gift Wrap Color</legend>
+            <div class="colors"></div>
+          </fieldset>
+          <div class="buy-row">
+            <div class="stepper">
+              <button aria-label="Decrease quantity" id="less">−</button>
+              <input type="number" aria-label="Quantity" name="quantity" min="1" max="99" value="1" required>
+              <button aria-label="Increase quantity" id="more">+</button>
+            </div>
+            <button class="button" id="add">Add to cart</button>
+          </div>
+          <div class="product-links">
+            <a id="share-email"><span aria-hidden="true" class="icon">&#xf003;</span> Email to a friend</a>
+            <button id="save"><span aria-hidden="true" class="icon">&#xf08a;</span> Wishlist</button>
+            <button id="print"><span aria-hidden="true" class="icon">&#xf02f;</span> Print</button>
+          </div>
+        </div>
+      </div>
+      <div class="info-tabs">
+        <button aria-pressed="true" aria-controls="info">More info</button>
+        <button aria-pressed="false" aria-controls="data">Data sheet</button>
+        <button aria-pressed="false" aria-controls="reviews">Reviews</button>
+      </div>
+      <p id="info"></p>
+      <p id="data" hidden></p>
+      <p id="reviews" hidden></p>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+</html>
