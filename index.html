@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Christ Christmas Gift Shop</title>
+  <link rel="icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/lists.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/home.js"></script>
+  <script defer src="js/lists.js"></script>
+</head>
+
+<body>
+  <header></header>
+  <main>
+    <section class="hero" aria-label="Christmas offers">
+      <div class="hero-slide active">
+        <div class="hero-copy">
+          <p class="offer">Save 25%</p>
+          <h1>Christmas Sale</h1>
+          <p class="intro">Find a little Christmas magic for everyone on your list. Explore our collection of festive
+            candles, sparkling trees and gifts to tuck under the branches.</p>
+          <a class="outline-button" href="shop.html">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-slide gifts" inert></div>
+      <div class="dots">
+        <button aria-label="Christmas decorations" aria-pressed="true"></button>
+        <button aria-label="Christmas gifts" aria-pressed="false"></button>
+      </div>
+    </section>
+
+    <div class="container promotions">
+      <section class="gift-banner">
+        <h2><small>Gifts</small>Christmas</h2>
+        <a class="outline-button" href="shop.html?q=Toys">Shop Now</a>
+      </section>
+      <section class="offer-banner">
+        <h2><small>Save <em>25%</em></small><em>Offer</em> Christmas</h2>
+        <a href="shop.html">Shop Now</a>
+      </section>
+    </div>
+
+    <section class="container section-space" id="featured">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="product-grid"></div>
+    </section>
+
+    <section class="reviews section-space">
+      <div class="container">
+        <h2 class="section-title">Customer Reviews</h2>
+        <img src="assets/images/testimonial/1.jpg" width="114" height="114" alt="" loading="lazy">
+        <figure aria-live="polite">
+          <blockquote>We lit the candles after dinner and left the tree lights on. Even the children wanted to stay at
+            the table a little longer.</blockquote>
+          <figcaption>Betty Moore</figcaption>
+        </figure>
+        <div class="dots">
+          <button aria-label="Review 1" aria-pressed="true"></button>
+          <button aria-label="Review 2" aria-pressed="false"></button>
+          <button aria-label="Review 3" aria-pressed="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container newsletter section-space">
+      <h2 class="section-title">Newsletter</h2>
+      <p>Sign up for Christmas decorating ideas, gift guides and seasonal offers.</p>
+      <form>
+        <input type="email" name="email" aria-label="Email address" autocomplete="email"
+          placeholder="Your email address" required>
+        <button class="button">Subscribe</button>
+      </form>
+      <p class="note" role="status"></p>
+    </section>
+
+    <section class="section-space" id="blog">
+      <div class="container">
+        <h2 class="section-title">Christmas Blog</h2>
+        <div class="blog-grid">
+          <article>
+            <img src="assets/images/blog/1.jpg" alt="Wrapped presents under the tree" loading="lazy">
+            <time datetime="2026-12-02">2 December 2026</time>
+            <h3>How to wrap a Christmas gift</h3>
+            <p>A roll of kraft paper and a length of ribbon can dress up a whole pile of presents.</p>
+            <details>
+              <summary>Read more</summary>
+              <p>Fold the long edge of the paper under itself for a neat seam. Tie a bow and tuck a handwritten tag or a
+                sprig of pine under the knot.</p>
+            </details>
+          </article>
+          <article>
+            <img src="assets/images/blog/2.jpg" alt="Child holding a present" loading="lazy">
+            <time datetime="2026-12-09">9 December 2026</time>
+            <h3>A Christmas Eve box for children</h3>
+            <p>Put together a small box of things your family can enjoy together before bed.</p>
+            <details>
+              <summary>Read more</summary>
+              <p>Choose a favourite story, a pair of cosy socks and the ingredients for hot chocolate. Leave a little
+                space for a letter to Santa.</p>
+            </details>
+          </article>
+          <article>
+            <img src="assets/images/blog/3.jpg" alt="Child in a red Santa hat" loading="lazy">
+            <time datetime="2026-12-16">16 December 2026</time>
+            <h3>Family photos by the tree</h3>
+            <p>Keep a Santa hat handy and let everyone take a turn behind the camera.</p>
+            <details>
+              <summary>Read more</summary>
+              <p>Gather near a window while there is still daylight. Leave a few feet between your family and the tree
+                so the lights soften in the background.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+
+</html>
